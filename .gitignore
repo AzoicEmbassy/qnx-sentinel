@@ -1,0 +1,6 @@
+﻿.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+qnx_target/pulse_worker
+examples/sample_fault_demo
