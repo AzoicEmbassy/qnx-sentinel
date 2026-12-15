@@ -1,5 +1,6 @@
 ﻿import os
 import subprocess
+
 import paramiko
 
 
@@ -74,7 +75,7 @@ def run_on_qnx_qemu(
             "pidin": pidin_text,
             "slog2info": slog_text,
         }
-    except Exception as exc:
+    except Exception as exc:  # noqa: BLE001
         return {
             "connected": False,
             "exit_code": -1,

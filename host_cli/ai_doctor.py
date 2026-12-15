@@ -22,7 +22,7 @@ def analyze_telemetry(code_text: str, build_res: dict, run_res: dict) -> str:
             )
             if response.text:
                 return response.text
-        except Exception as exc:
+        except Exception as exc:  # noqa: BLE001
             fallback_note = f"> *AI API fallback ({exc}); showing rule-based QNX telemetry summary.*\n\n"
     else:
         fallback_note = "> *`GEMINI_API_KEY` not set; showing rule-based QNX telemetry summary.*\n\n"
